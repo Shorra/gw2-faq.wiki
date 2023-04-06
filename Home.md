@@ -1,4 +1,6 @@
-Welcome to the gw2-faq wiki!
+Welcome to the our gw2-faq wiki!
 
+This is our landing page for the new players of Guild Wars.
+With this, players should all receive the same advice and Information.
 
-Testing initial wiki for House of the Darkmoon.
+This is delivered under the guild House of the Darkmoon.
