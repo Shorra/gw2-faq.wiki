@@ -1,19 +1,30 @@
 # Overview
 
 ## Daily Gold Farming
-
-* Daily Login - average 2 gold per day
-* Daily Achievements - 2 gold per day
-* Guild Hall Nodes - average 1 gold per day
-* Home Instance Nodes - average 6 gold per day
-* Quartz Crystal Charging - 1 gold per day
-* Daily Crafting - link below
-* Using Converters - roughly 1 gold per day
-* Alt Character Parking - link below (around 3 gold per day)
-* Drizzlewood Coast Material Donations - link below (around 2 gold per day)
-* Icebrood Saga Strikes - round 12 gold per day (without FS)
-* Daily Fractals - T4s roughly 20 gold per day (adding CMs daily will increase profits to 40 gold per day)
-* Discounted Fractal Encryption Keys** - 2 gold per day (Make sure you have recursive resourcing mastery under fractal tree !!)
+| Command    | Info                                                                                                                         |
+|------------|------------------------------------------------------------------------------------------------------------------------------|
+| Daily Login | Average 2 Gold Per Day |
+|------------|------------------------------------------------------------------------------------------------------------------------------|
+| Daily Achievements | 2 Gold Per Day |
+|------------|------------------------------------------------------------------------------------------------------------------------------|
+| Guild Hall Nodes | Average 1 Gold Per Day |
+|------------|------------------------------------------------------------------------------------------------------------------------------|
+| Quartz Crystal Charging | 1 Gold Per Day |
+|------------|------------------------------------------------------------------------------------------------------------------------------|
+| Daily Crafting | |
+|------------|------------------------------------------------------------------------------------------------------------------------------|
+| Using Converters | Average 1 Gold Per Day |
+|------------|------------------------------------------------------------------------------------------------------------------------------|
+| Alt Character Parking | 
+|------------|------------------------------------------------------------------------------------------------------------------------------|
+| Drizzlewood Coast Material Donations | Average 2 Gold Per Day |
+|------------|------------------------------------------------------------------------------------------------------------------------------|
+| Icebrood Saga Strikes | Average 12 Gold Per Day |
+|------------|------------------------------------------------------------------------------------------------------------------------------|
+| Daily Fractals | T4's Average 20 Gold Per Day / Adding CM's Daily Will Increase Profits to 40 Gold Per Day |
+|------------|------------------------------------------------------------------------------------------------------------------------------|
+| Discounted Fractal Encryption Keys | 2 Gold Per Day |
+|------------|------------------------------------------------------------------------------------------------------------------------------|
 
 Additionally you can do map META events daily for more rewards
 
