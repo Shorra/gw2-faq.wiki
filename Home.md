@@ -5,4 +5,6 @@ With this, players should all receive the same advice and Information.
 
 This is project is housekeeping for the guild House of the Darkmoon.
 
-[Imgur](https://i.imgur.com/m0qP8qA.jpg)
+<img src="https://i.imgur.com/m0qP8qA.jpg"
+     alt="Markdown Monster icon"
+     style="float: left; margin-right: 5px;" />
