@@ -7,4 +7,4 @@ This is project is housekeeping for the guild House of the Darkmoon.
 
 <img src="https://i.imgur.com/m0qP8qA.jpg"
      alt="Markdown Monster icon"
-     style="float: left; margin-right: 5px;" />
+     style="float: left; margin-right: 1px;" />
