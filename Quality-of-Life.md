@@ -26,6 +26,13 @@ In order to do this simply type in your chat `/wiki` then followed by <kbd>Alt</
 | `/emotelist` | Displays a list of available Emotes in your chat window. |
 | `/gg` | Kills yourself. Can only be down in Raids, Strikes and Fractals. Useful if a player has reached a checkpoint. Also available as /ff |
 
+## Abbriviation
+
+```
+TP = Trading Post
+WB = World Boss
+```
+
 ## Websites
 [GW2 Efficiency](https://gw2efficiency.com)
 
