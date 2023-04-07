@@ -1,5 +1,3 @@
-# Overview
-
 GW2 makes it possible to use the chat window not only for the purpose of texting. It also gives you the possibility to enter commands. Commands can be used for example to show wiki pages or triggering emotes.
 
 Every command starts with a `/`. Examples:
