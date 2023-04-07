@@ -5,4 +5,4 @@ With this, players should all receive the same advice and Information.
 
 This is project is housekeeping for the guild House of the Darkmoon.
 
-![](https://imgur.com/m0qP8qA)
+![Guild Wars 2](https://imgur.com/m0qP8qA)
