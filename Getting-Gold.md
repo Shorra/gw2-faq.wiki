@@ -9,7 +9,7 @@ Gold Making can seem quite
 | Daily Achievements | 2 Gold Per Day |
 | Guild Hall Nodes | Average 1 Gold Per Day |
 | Quartz Crystal Charging | 1 Gold Per Day |
-| Daily Crafting | | (Link Below) |
+| Daily Crafting | | Link Below |
 | Using Converters | Average 1 Gold Per Day |
 | Alt Character Parking | Average 3 Gold Per Day |
 | Drizzlewood Coast Material Donations | Average 2 Gold Per Day (Link Below) |
