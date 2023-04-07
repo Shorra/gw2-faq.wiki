@@ -22,6 +22,6 @@ In order to do this simply type in your chat /wiki then followed by <kbd>Alt</kb
 |------------|------------------------------------------------------------------------------------------------------------------------------|
 | `/wiki et` | Will send you to the Guild Wars 2 Wikipedia with Event Timers for World Bosses across all of Tyria, and all it's expansions. |
 | `/wiki FR` | This will search the other language wiki's for the matching keywords (FR: French, ES: Spanish, DE: German)
-| `/g1 to /g5` | Allows you to talk in Guild Chat |
+| `/g1` | Allows you to talk in Guild Chat |
 
 ## Websites
