@@ -1,4 +1,6 @@
-# Commands
+# Overview
+
+## Commands
 GW2 makes it possible to use the chat window not only for the purpose of texting. It also gives you the possibility to enter commands. Commands can be used for example to show wiki pages or triggering emotes.
 
 Every command starts with a `/`. Examples:
@@ -19,3 +21,5 @@ In order to do this simply type in your chat /wiki then followed by <kbd>Alt</kb
 | Command    | Info                                                                                                                         |
 |------------|------------------------------------------------------------------------------------------------------------------------------|
 | `/wiki et` | Will send you to the Guild Wars 2 Wikipedia with Event Timers for World Bosses across all of Tyria, and all it's expansions. |
+
+## Websites
