@@ -27,6 +27,8 @@ In order to do this simply type in your chat /wiki then followed by <kbd>Alt</kb
 | `/gg` | Kills yourself. Can only be down in Raids, Strikes and Fractals. Useful if a player has reached a checkpoint. Also available as /ff |
 
 ## Websites
-gw2efficiency
-Hardstuck
-Snowcrow
+[Guild Wars 2 Efficiency](https://gw2efficiency.com)
+
+[Hardstuck](https://hardstuck.gg)
+
+[Snowcrows](https://snowcrows.com/en/home)
