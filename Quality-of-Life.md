@@ -23,5 +23,7 @@ In order to do this simply type in your chat /wiki then followed by <kbd>Alt</kb
 | `/wiki et` | Will send you to the Guild Wars 2 Wikipedia with Event Timers for World Bosses across all of Tyria, and all it's expansions. |
 | `/wiki FR` | This will search the other language wiki's for the matching keywords (FR: French, ES: Spanish, DE: German)
 | `/g1` | Allows you to talk in Guild Chat |
+| `/emotelist` | Displays a list of available Emotes in your chat window. |
+| `/gg` | Kills yourself. Can only be down in Raids, Strikes and Fractals. Useful if a player has reached a checkpoint. Also available as /ff |
 
 ## Websites
