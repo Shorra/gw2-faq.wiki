@@ -1,5 +1,7 @@
 # Overview
 
+Gold Making can seem quite 
+
 ## Daily Gold Farming
 | Command    | Info                                                                                                                         |
 |------------|------------------------------------------------------------------------------------------------------------------------------|
@@ -7,10 +9,10 @@
 | Daily Achievements | 2 Gold Per Day |
 | Guild Hall Nodes | Average 1 Gold Per Day |
 | Quartz Crystal Charging | 1 Gold Per Day |
-| Daily Crafting | |
+| Daily Crafting | | (Link Below) |
 | Using Converters | Average 1 Gold Per Day |
-| Alt Character Parking | 
-| Drizzlewood Coast Material Donations | Average 2 Gold Per Day |
+| Alt Character Parking | Average 3 Gold Per Day |
+| Drizzlewood Coast Material Donations | Average 2 Gold Per Day (Link Below) |
 | Icebrood Saga Strikes | Average 12 Gold Per Day |
 | Daily Fractals | T4's Average 20 Gold Per Day / Adding CM's Daily Will Increase Profits to 40 Gold Per Day |
 | Discounted Fractal Encryption Keys | 2 Gold Per Day |
