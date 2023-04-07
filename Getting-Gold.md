@@ -1,6 +1,6 @@
 # Overview
 
-Gold Making can seem quite 
+Gold Making can seem quite daunting and rather difficult. It is most likely 
 
 ## Daily Gold Farming
 | Command    | Info                                                                                                                         |
