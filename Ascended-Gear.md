@@ -1,3 +1,11 @@
+
+
+## Armor
+
+## Weapons
+
+## Trinkets
+
 Path of Fire Profession Collections: Shortbow, 2x Sword, 2x Dagger, 2x Axe, Torch, Rifle
 The easiest/quickest ascended gear collections from all three expansions. 
 
