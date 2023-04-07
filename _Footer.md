@@ -1,1 +1,1 @@
-The content of these guides is subject to change as a result of experience, new information, changes in Gw2 Nerfs, Buffs and the availability of resources.
+The content of these guides is subject to change as a result of experience, new information, changes in Game Update Notes and the availability of resources.
