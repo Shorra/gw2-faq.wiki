@@ -3,6 +3,7 @@
 ## Armor
 
 ## Weapons
+https://i.imgur.com/m0qP8qA.jpg
 
 ## Trinkets
 
