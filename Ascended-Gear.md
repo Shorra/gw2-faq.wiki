@@ -3,7 +3,11 @@
 ## Armor
 
 ## Weapons
-https://i.imgur.com/m0qP8qA.jpg
+
+<img src="
+![image](https://user-images.githubusercontent.com/30725055/230618621-cb39c2ba-7f03-473e-96d6-577b1e02ca6f.png)"
+     alt="Markdown Monster icon"
+     style="float: left; margin-right: 1px;" />
 
 ## Trinkets
 
