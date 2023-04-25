@@ -7,4 +7,5 @@ With this, our members should receive the same advice and information.
      alt="Markdown Monster icon"
      style="float: left; margin-right: 1px;" />
 
-This project is housekeeping for the guild House of the Darkmoon.
+This fan made project is housekeeping for the guild House of the Darkmoon.
+
